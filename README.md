@@ -292,6 +292,7 @@ I enjoy building practical software that combines strong engineering, thoughtful
 
 ---
 
+<!--
 ## Trophies
 
 <div align="center">
@@ -301,6 +302,7 @@ I enjoy building practical software that combines strong engineering, thoughtful
 </div>
 
 ---
+-->
 
 ## Connect With Me
 
