@@ -31,7 +31,7 @@
 
 ## About Me
 
-<img align="right" width="360" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" alt="Coding animation" />
+<img align="left" width="360" hspace="24" src="./index-natural-rain.gif" alt="Natural rain profile animation" />
 
 Hi, I'm **Yasharth Kesarwani**, a pre-final year **Computer Science and Engineering** undergraduate at **SRM Institute of Science and Technology, Kattankulathur**.
 
@@ -45,7 +45,7 @@ I enjoy building practical software that combines strong engineering, thoughtful
 
 > **Learn. Build. Break. Repeat.**
 
-<br clear="right" />
+<br clear="left" />
 
 ---
 
@@ -73,6 +73,12 @@ I enjoy building practical software that combines strong engineering, thoughtful
     </td>
   </tr>
 </table>
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm1yNmh0Mzh0MXY1eHFiOHMzZ2E0aDc3Mjg2bng1b2FhbWhtcWFoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/85TW2mdQEMviblrZts/giphy.gif" width="480" alt="Animated coding GIF" />
+
+</div>
 
 <div align="center">
 
