@@ -244,7 +244,7 @@ I enjoy building practical software that combines strong engineering, thoughtful
       </table>
     </td>
     <td width="25%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHV1ZmhyeTBjNWVyaTMyc2RzdWxxenIyd3E4MmpwdTI1czF5djkyMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZYTULXRm6fCZ2Phkiq/giphy.gif" width="160" alt="Animated developer GIF" />
+      <img src="https://media.giphy.com/media/ZYTULXRm6fCZ2Phkiq/giphy-downsized.gif" width="160" alt="Animated developer GIF" />
     </td>
   </tr>
 </table>
