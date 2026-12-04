@@ -76,12 +76,6 @@ I enjoy building practical software that combines strong engineering, thoughtful
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm1yNmh0Mzh0MXY1eHFiOHMzZ2E0aDc3Mjg2bng1b2FhbWhtcWFoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/85TW2mdQEMviblrZts/giphy.gif" width="480" alt="Animated coding GIF" />
-
-</div>
-
-<div align="center">
-
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="360" alt="Animated coding character" />
 
 </div>
@@ -237,13 +231,23 @@ I enjoy building practical software that combines strong engineering, thoughtful
 
 ## Developer Dashboard
 
-| Track | Signal |
-|:---|:---|
-| **Primary stack** | React, Node.js, Express, MongoDB, Prisma |
-| **AI/ML focus** | Deep learning, computer vision, model evaluation |
-| **Core strengths** | Full-stack apps, dashboards, clean APIs, responsive UI |
-| **Currently building** | Practical projects that mix software engineering with intelligent systems |
-| **Collaboration fit** | Open source, hackathons, AI tools, MERN products |
+<table>
+  <tr>
+    <td width="75%" valign="middle">
+      <table>
+        <tr><th align="left">Track</th><th align="left">Signal</th></tr>
+        <tr><td><strong>Primary stack</strong></td><td>React, Node.js, Express, MongoDB, Prisma</td></tr>
+        <tr><td><strong>AI/ML focus</strong></td><td>Deep learning, computer vision, model evaluation</td></tr>
+        <tr><td><strong>Core strengths</strong></td><td>Full-stack apps, dashboards, clean APIs, responsive UI</td></tr>
+        <tr><td><strong>Currently building</strong></td><td>Practical projects that mix software engineering with intelligent systems</td></tr>
+        <tr><td><strong>Collaboration fit</strong></td><td>Open source, hackathons, AI tools, MERN products</td></tr>
+      </table>
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHV1ZmhyeTBjNWVyaTMyc2RzdWxxenIyd3E4MmpwdTI1czF5djkyMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZYTULXRm6fCZ2Phkiq/giphy.gif" width="160" alt="Animated developer GIF" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -261,12 +265,22 @@ I enjoy building practical software that combines strong engineering, thoughtful
 
 ## Current Focus
 
-| Area | What I am sharpening |
-|:---|:---|
-| 🤖 AI/ML | Deep learning, computer vision, model evaluation |
-| 🌐 Full Stack | MERN apps, APIs, dashboards, responsive interfaces |
-| 📊 Data Science | Analysis, visualization, practical insight loops |
-| 🔓 Open Source | Documentation, contributions, community learning |
+<table>
+  <tr>
+    <td width="75%" valign="middle">
+      <table>
+        <tr><th align="left">Area</th><th align="left">What I am sharpening</th></tr>
+        <tr><td>🤖 AI/ML</td><td>Deep learning, computer vision, model evaluation</td></tr>
+        <tr><td>🌐 Full Stack</td><td>MERN apps, APIs, dashboards, responsive interfaces</td></tr>
+        <tr><td>📊 Data Science</td><td>Analysis, visualization, practical insight loops</td></tr>
+        <tr><td>🔓 Open Source</td><td>Documentation, contributions, community learning</td></tr>
+      </table>
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm1yNmh0Mzh0MXY1eHFiOHMzZ2E0aDc3Mjg2bng1b2FhbWhtcWFoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/85TW2mdQEMviblrZts/giphy.gif" width="160" alt="Animated coding GIF" />
+    </td>
+  </tr>
+</table>
 
 ---
 
