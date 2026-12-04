@@ -31,7 +31,7 @@
 
 ## About Me
 
-<img align="left" width="360" hspace="24" src="./index-natural-rain.gif" alt="Natural rain profile animation" />
+<img align="left" width="220" hspace="16" src="./index-natural-rain.gif" alt="Natural rain profile animation" />
 
 Hi, I'm **Yasharth Kesarwani**, a pre-final year **Computer Science and Engineering** undergraduate at **SRM Institute of Science and Technology, Kattankulathur**.
 
